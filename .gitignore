@@ -1,0 +1,21 @@
+cd "C:\Work\fullstack-project-hina atif"
+New-Item -Path README.md -ItemType File -Force
+@'
+# fullstack-project-hina atif
+
+A clean, professional fullstack portfolio project by Hina Atif.
+'@ | Out-File -FilePath README.md -Encoding utf8
+
+New-Item -Path .gitignore -ItemType File -Force
+@'
+# Common ignores
+__pycache__/
+*.pyc
+env/
+venv/
+.env
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
+'@ | Out-File -FilePath .gitignore -Encoding utf8

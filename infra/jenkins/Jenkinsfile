@@ -1,0 +1,21 @@
+pipeline {
+    agent any
+    stages {
+        stage('Build') {
+            steps {
+                echo 'Building backend and frontend...'
+                sh './infra/scripts/deploy.sh'
+            }
+        }
+        stage('Test') {
+            steps {
+                echo 'Run your tests here'
+            }
+        }
+        stage('Deploy') {
+            steps {
+                echo 'Deploying application...'
+            }
+        }
+    }
+}
